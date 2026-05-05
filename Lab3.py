@@ -6,6 +6,18 @@ SORT_DESCENDING = 1
 
 def bubble_sort(arr, sorting_order):
 
+    #---------------------------------------------------------------------------#
+    if len(arr) == 0:
+        return 0
+
+    if len(arr) >= 10:
+        return 1
+
+    for value in arr:
+        if type(value) != int:
+            return 2
+    #---------------------------------------------------------------------------#
+
     # Copy input list to results list
     arr_result = arr.copy()
 
